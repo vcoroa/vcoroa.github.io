@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página não encontrada</title>
+<meta name="robots" content="noindex">
+<script>
+  // Published by the loterias repo (infra/pages-404.html). /loterias/... -> /loterias,
+  // keeping ?l=…&p=… and #tab. Any other missing page just shows the message below.
+  if (/^\/loterias\//i.test(location.pathname)) {
+    location.replace('/loterias' + location.search + location.hash);
+  }
+</script>
+<style>
+  body { font-family: system-ui, sans-serif; display: grid; place-items: center; min-height: 90vh; color: #333; }
+  a { color: #209869; }
+</style>
+</head>
+<body>
+<main>
+  <h1>404</h1>
+  <p>Página não encontrada. <a href="/">Voltar ao início</a></p>
+</main>
+</body>
+</html>
